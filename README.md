@@ -1,6 +1,6 @@
 # Hey, I'm Jack 👋
 
-**Developer · Web Development · Creative Projects**
+**Developer · Web Development · Cyber Security Student**
 
 I enjoy turning ideas into things people can actually use. I work across frontend and backend development, experiment with new technologies, and build projects that combine functionality with a little creativity.
 
