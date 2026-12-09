@@ -34,11 +34,10 @@ I'm also interested in full-stack applications, creative interfaces, databases, 
 
 ## 📊 GitHub Stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JackPrograms123&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Jack's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JackPrograms123&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JackPrograms123&theme=github_dark" alt="Jack's GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JackPrograms123&theme=github_dark" alt="Most used languages" />
 </p>
-
 ---
 
 ### 🤝 Let's Connect
